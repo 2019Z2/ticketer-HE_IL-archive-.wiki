@@ -5,4 +5,5 @@ Welcome to the ticketer-HE_IL-archive- wiki!
 **הסרת אחריות**
 
 הקוד מסופק "כמו שהוא" ואין אחריות על שום חלק מהקוד בשום דרך.
-  this code provided "as is" with no warranties or guaranties! 
+  
+this code provided "as is" with no warranties or guaranties! 
